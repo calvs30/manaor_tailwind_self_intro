@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calvin | About</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-gray-800">
+    <nav class="p-5 bg-white shadow md:flex md:items-center md:justify-between fixed w-full top-0 z-50">
+        <div class="flex justify-between items-center">
+            <a href="index.html">
+                <span class="text-2xl cursor-pointer font-[Pacifico] font-bold">
+                    Calvs.
+                </span>
+            </a>
+
+            <span class="text-3xl cursor-pointer md:hidden block">
+                <ion-icon name="menu" onclick="Menu(this)"></ion-icon>
+            </span>
+        </div>
+
+        <ul class="md:flex md:items-center z-[-1] md:z-auto md:static absolute bg-white w-full left-0 
+        md:w-auto md:py-0 py-4 md:pl-0 pl-7 md:opacity-100 opacity-0 top-[-400px] transition-all ease-in 
+        duration-500">
+
+            <li class="mx-4 my-6 md:my-0">
+                <a href="index.html" class="text-xl hover:text-cyan-600 duration-500">Home</a>
+            </li>
+
+            <li class="mx-4 my-6 md:my-0">
+                <a href="about.html" class="text-xl text-cyan-600 font-semibold duration-500">About</a>
+            </li>
+
+            <li class="mx-4 my-6 md:my-0">
+                <a href="travels.html" class="text-xl hover:text-cyan-600 duration-500">Travels</a>
+            </li>
+
+            <li class="mx-4 my-6 md:my-0">
+                <a href="foods.html" class="text-xl hover:text-cyan-600 duration-500">Foods</a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <section class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 text-center">
+                    <img src="assets/profile.jpg"
+                    class="rounded-xl shadow-lg mx-auto max-w-sm"
+                    alt="Calvin Profile">
+                </div>
+
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">About Me</h2>
+                    <p class="text-gray-600 leading-relaxed">
+                        I am a computer science student who aspires to become a data analyst or
+                        business analyst someday. As an introvert, I value quiet moments and enjoy
+                        meaningful connections with the people closest to me. I deeply love my
+                        family and cherish spending time with them, especially when we travel together.
+                        In my free time, I enjoy watching movies, particularly in the sci-fi, horror,
+                        adventure, musical, and mystery genres. I am also someone who appreciates order
+                        and takes pride in keeping my surroundings neat and clean.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">
+                Quotes & Bible Verses That Keep Me Motivated
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white shadow-lg rounded-xl p-6 text-center">
+                    <h5 class="italic">
+                        "When you want something, all the universe conspires in helping you to achieve it"
+                    </h5>
+                    <p class="mt-4 text-gray-500">- Paulo Coelho</p>
+                </div>
+
+                <div class="bg-white shadow-lg rounded-xl p-6 text-center">
+                    <h5 class="italic">
+                        "When the time is right, I the Lord will make it happen."
+                    </h5>
+                    <p class="mt-4 text-gray-500">- Isaiah 60:22</p>
+                </div>
+
+                <div class="bg-white shadow-lg rounded-xl p-6 text-center">
+                    <h5 class="italic">
+                        "Keep your face always toward the sunshine—and shadows will fall behind you."
+                    </h5>
+                    <p class="mt-4 text-gray-500">- Walt Whitman</p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="py-20">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">
+                My Goals & Future Aspirations
+            </h2>
+            <p class="text-gray-600 mb-12">
+                Here’s a brief look at my journey and where I aim to go in the near future.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white shadow-lg rounded-xl p-6">
+                    <h4 class="text-xl font-semibold mb-3">Now</h4>
+                    <p class="text-gray-600">
+                        Focused on my studies in computer science and honing my skills in data analysis,
+                        programming, and problem solving.
+                    </p>
+                </div>
+
+                <div class="bg-white shadow-lg rounded-xl p-6">
+                    <h4 class="text-xl font-semibold mb-3">Next</h4>
+                    <p class="text-gray-600">
+                        Gain real-world experience through internships or projects, explore business
+                        analysis opportunities, and improve my portfolio.
+                    </p>
+                </div>
+
+                <div class="bg-white shadow-lg rounded-xl p-6">
+                    <h4 class="text-xl font-semibold mb-3">Future</h4>
+                    <p class="text-gray-600">
+                        Become a professional data or business analyst, contribute to meaningful
+                        projects, and continue growing personally and professionally.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <footer class="bg-gray-50 shadow text-gray-800 text-center py-6">
+        <p>© 2026 Calvin. All rights reserved.</p>
+    </footer>
+
+    <script>
+
+    function Menu(e){
+        let list = document.querySelector('ul');
+
+        e.name === 'menu' ? (e.name = "close",
+        list.classList.add('top-[50px]'),
+        list.classList.add('opacity-100'))
+
+        : (e.name = "menu",
+        list.classList.remove('top-[50px]'),
+        list.classList.remove('opacity-100'))
+
+    }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calvin | Travels</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-gray-800">
+    <nav class="p-5 bg-white shadow md:flex md:items-center md:justify-between fixed w-full top-0 z-50">
+        <div class="flex justify-between items-center">
+            <a href="index.html">
+                <span class="text-2xl cursor-pointer font-[Pacifico] font-bold">
+                    Calvs.
+                </span>
+            </a>
+
+            <span class="text-3xl cursor-pointer md:hidden block">
+                <ion-icon name="menu" onclick="Menu(this)"></ion-icon>
+            </span>
+        </div>
+
+        <ul class="md:flex md:items-center z-[-1] md:z-auto md:static absolute bg-white w-full left-0 
+        md:w-auto md:py-0 py-4 md:pl-0 pl-7 md:opacity-100 opacity-0 top-[-400px] transition-all ease-in 
+        duration-500">
+
+            <li class="mx-4 my-6 md:my-0">
+                <a href="index.html" class="text-xl hover:text-cyan-600 duration-500">Home</a>
+            </li>
+
+            <li class="mx-4 my-6 md:my-0">
+                <a href="about.html" class="text-xl hover:text-cyan-600 duration-500">About</a>
+            </li>
+
+            <li class="mx-4 my-6 md:my-0">
+                <a href="travels.html" class="text-xl text-cyan-600 font-semibold duration-500">Travels</a>
+            </li>
+
+            <li class="mx-4 my-6 md:my-0">
+                <a href="foods.html" class="text-xl hover:text-cyan-600 duration-500">Foods</a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <section class="relative h-screen bg-[url('assets/feature3.jpg')] bg-cover bg-center flex items-center justify-center text-center">
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="relative max-w-2xl text-white px-6">
+            <h1 class="text-5xl font-bold mb-6">Dream Destinations</h1>
+            <p class="text-lg">
+                Places I dream of exploring, adventures I hope to experience, and memories I look forward
+                to creating. Each destination represents a future story waiting to be lived and shared.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white shadow-lg rounded-xl overflow-hidden">
+                    <img src="assets/country1.jpg" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h5 class="text-xl font-semibold mb-3">London</h5>
+                        <p class="text-gray-600">
+                            London is a vibrant city where historic landmarks like Big Ben and the Tower of London
+                            stand alongside modern skyscrapers. It’s known for its rich culture, diverse neighborhoods,
+                            and world-class museums.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white shadow-lg rounded-xl overflow-hidden">
+                    <img src="assets/country2.jpg" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h5 class="text-xl font-semibold mb-3">Paris, France</h5>
+                        <p class="text-gray-600">
+                            Paris is often called the City of Love, famous for the Eiffel Tower and charming streets.
+                            It is a global center for art, fashion, cuisine, and home to world-class museums.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="bg-white shadow-lg rounded-xl overflow-hidden">
+                    <img src="assets/country3.jpg" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h5 class="text-xl font-semibold mb-3">Greece</h5>
+                        <p class="text-gray-600">
+                            Greece is rich in ancient history and known as the birthplace of democracy.
+                            It features stunning islands, clear blue seas, and iconic ruins like the Acropolis.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white shadow text-gray-800 text-center py-6">
+        <p>© 2026 Calvin. All rights reserved.</p>
+    </footer>
+
+    <script>
+
+    function Menu(e){
+        let list = document.querySelector('ul');
+
+        e.name === 'menu' ? (e.name = "close",
+        list.classList.add('top-[50px]'),
+        list.classList.add('opacity-100'))
+
+        : (e.name = "menu",
+        list.classList.remove('top-[50px]'),
+        list.classList.remove('opacity-100'))
+
+    }
+
+    </script>
+
+</body>
+</html>
